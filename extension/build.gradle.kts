@@ -17,9 +17,9 @@ typewriter {
         description = """
             Display schematics in your interactions and create
             beautiful places directly in Typewriter.
-            Created by the Legends of Xania.
+            Created by Heimwyr.
         """.trimIndent()
-        engineVersion = "0.9.0-beta-177"
+        engineVersion = "0.9.0-beta-178"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
         paper()
     }
